@@ -1,0 +1,4 @@
+SUBIR A GITHUB: todos los archivos de esta carpeta (index.html, muestra_gratis.pdf, test_de_ingreso.pdf, og.png, robots.txt, sitemap.xml) y, cuando la tengas, tu foto como foto.jpg.
+NO subir la guía completa.
+Buscá en index.html los textos amarillos que dicen COMPLETAR y reemplazalos por datos reales (nombre, dojo, revisión técnica, testimonios reales). Si no tenés testimonios, borrá esa sección.
+GitHub Pages no permite usar el sitio como tienda: no agregues precios ni botones de pago.
